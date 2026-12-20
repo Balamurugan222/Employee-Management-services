@@ -1,0 +1,266 @@
+
+.navbar {
+  height: 75px;
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+/* Search */
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 390px;
+  max-width: 50%;
+  padding: 10px 13px;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  color: #94a3b8;
+  background: #f8fafc;
+}
+
+.navbar-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  color: #334155;
+}
+
+.navbar-search input::placeholder {
+  color: #94a3b8;
+}
+
+.search-shortcut {
+  font-size: 10px;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+/* Right Section */
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navbar-notification-wrapper,
+.navbar-profile-wrapper {
+  position: relative;
+}
+
+.navbar-icon-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.navbar-icon-button:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.notification-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #ef4444;
+  border: 2px solid white;
+  border-radius: 50%;
+  top: 7px;
+  right: 7px;
+}
+
+/* Admin Profile */
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  color: #334155;
+  text-align: left;
+}
+
+.admin-avatar {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #2563eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.admin-info h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+}
+
+.admin-info span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* Dropdown */
+
+.navbar-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 15px);
+  width: 260px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 11px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.12);
+  padding: 12px;
+  z-index: 200;
+}
+
+.notification-dropdown h3 {
+  font-size: 15px;
+  margin: 5px 5px 14px;
+}
+
+.notification-item {
+  display: flex;
+  gap: 10px;
+  padding: 12px 5px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.notification-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2563eb;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.notification-item strong {
+  font-size: 12px;
+  color: #334155;
+}
+
+.notification-item p {
+  font-size: 11px;
+  color: #64748b;
+  margin: 5px 0;
+}
+
+.notification-item small {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.dropdown-user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 5px 13px;
+}
+
+.dropdown-user-info strong {
+  font-size: 13px;
+}
+
+.dropdown-user-info p {
+  font-size: 11px;
+  color: #94a3b8;
+  margin: 4px 0 0;
+}
+
+.dropdown-divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 7px 0;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 11px 9px;
+  border: none;
+  background: transparent;
+  border-radius: 7px;
+  text-align: left;
+  font-size: 13px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+.logout-item {
+  color: #dc2626;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 14px;
+    height: 65px;
+  }
+
+  .navbar-search {
+    width: auto;
+    max-width: 55%;
+    padding: 9px;
+  }
+
+  .search-shortcut {
+    display: none;
+  }
+
+  .navbar-right {
+    gap: 10px;
+  }
+
+  .admin-info {
+    display: none;
+  }
+}
+
+@media (max-width: 450px) {
+  .navbar-search input {
+    width: 100px;
+  }
+
+  .navbar-dropdown {
+    width: 230px;
+  }
+}
